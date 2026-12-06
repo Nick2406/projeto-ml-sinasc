@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# dados brutos não vão para o repositório (são obtidos pelo notebook 00)
+dados/
+*.csv
+*.zip
