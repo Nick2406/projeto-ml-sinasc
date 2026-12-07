@@ -20,3 +20,4 @@ Fonte: Secretaria Municipal da Saúde de São Paulo — dados abertos.
 - `notebooks/00_obtencao_dados.ipynb` — download dos dados
 - `notebooks/01_eda.ipynb` — ficha da base e análise exploratória
 - (os próximos notebooks serão adicionados ao longo do projeto)
+- download manual pelo link https://prefeitura.sp.gov.br/documents/d/saude/dnre2024csv
